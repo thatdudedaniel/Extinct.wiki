@@ -1,5 +1,5 @@
 # Planned Updates
 
 
-* Error Handling 
+* Error Logging  
 * Ability to only backup new files
